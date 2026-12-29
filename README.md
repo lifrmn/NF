@@ -1,3 +1,29 @@
+# NFC Payment
+
+`NF`
+
+**[Bahasa Indonesia](#bahasa-indonesia) · [English](#english)**
+
+## Bahasa Indonesia
+
+Prototipe pembayaran menggunakan kartu NFC. Aplikasi seluler menangani interaksi pengguna, layanan backend memproses permintaan, dan panel admin menyediakan tampilan pengelolaan.
+
+**Mulai di sini:** Periksa konfigurasi layanan di setiap direktori. Setelah dependensi terpasang, jalankan `npm run backend`, `npm run admin`, dan `npm start` di terminal terpisah. Gunakan data uji.
+
+## English
+
+An NFC card payment prototype. The mobile client handles user interaction, the backend processes requests, and the admin panel provides a management interface.
+
+**Getting started:** Check the service configuration in each directory. Once dependencies are installed, run `npm run backend`, `npm run admin`, and `npm start` in separate terminals. Use test data.
+
+## Kode sumber / Source code
+
+[App.tsx](./App.tsx) · [src](./src) · [backend](./backend) · [admin](./admin)
+
+---
+
+## Dokumentasi lanjutan / Further documentation
+
 # 💳 Sistem Pembayaran Digital dengan NFC
 
 Aplikasi pembayaran digital menggunakan teknologi NFC (Near Field Communication) dengan deteksi fraud berbasis AI.
